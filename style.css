@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Zilla+Slab&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+    color: white;
+}
+
+/* Header */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    flex-wrap: wrap;
+}
+.logo {
+    height: 50px;
+    width: auto;
+}
+.nav-items {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-items li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+.nav-items li a:hover {
+    color: #b71c1c;
+    border-bottom: 2px solid #b71c1c;
+}
+.header-buttons .btn {
+    margin-left: 10px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: #212529;
+    color: white;
+}
+
+/* Hero1 */
+.hero1 img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* Hero2 */
+.hero2 {
+    text-align: center;
+    padding: 30px 10px;
+}
+.hero2 span {
+    font-family: 'Pacifico', cursive;
+    font-size: 50px;
+}
+.text {
+    font-size: 16px;
+}
+.boxes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.box {
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+    background-color: white;
+}
+.box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+.box img:hover {
+    transform: scale(1.05);
+}
+
+/* Hero3 / Locations */
+.location-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+}
+.location-box img {
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+    object-fit: cover;
+}
+.location-box p, .location-box h3 {
+    text-align: center;
+}
+
+/* Express Franchises Boxes */
+.divbox-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.divbox {
+    background-color: #212529;
+    width: 300px;
+    padding: 10px;
+    border-radius: 8px;
+}
+.divbox img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.divbox ul {
+    list-style: none;
+    text-align: center;
+    margin-top: 10px;
+}
+.divbox ul li {
+    margin: 5px 0;
+}
+
+/* Footer */
+.footer {
+    background-color: #212529;
+    padding: 50px 20px;
+}
+.footer .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.footer-col {
+    flex: 1 1 250px;
+}
+.footer-col a {
+    display: block;
+    color: #ffffffb3;
+    text-decoration: none;
+    margin: 5px 0;
+}
+.footer-col a:hover {
+    color: #b71c1c;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .hero1 img {
+        height: 300px;
+    }
+    .boxes-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .divbox-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav-items {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .header-buttons {
+        margin-top: 10px;
+    }
+}
